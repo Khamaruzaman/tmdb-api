@@ -1,0 +1,22 @@
+[project]
+name = "tmdb-cli"
+version = "0.1.0"
+description = "simple tmdb api for fetching movie data"
+authors = [
+    {name = "Khamaruzaman",email = "riahanathyahya@gmail.com"}
+]
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.4.1",
+    "python-dotenv>=1.2.2",
+    "requests>=2.34.2",
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+
+[project.scripts]
+tmdb-app = "tmdb_cli.main:call_tmdb"
